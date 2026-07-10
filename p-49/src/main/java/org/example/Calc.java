@@ -14,7 +14,11 @@ public class Calc {
             } else if(arr[i].equals("-")) {
                 num -= Integer.parseInt(arr[i+1]);
                 i += 2;
-            } else i++;
+            } else if(arr[i].equals("*")) {
+                num *= Integer.parseInt(arr[i+1]);
+                i += 2;
+            }
+            else i++;
         }
         return num;
     }
