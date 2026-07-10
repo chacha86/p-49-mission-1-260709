@@ -4,10 +4,18 @@ public class Calc {
 
     public static int run(String poly) {
         String[] arr = poly.split(" ");
-        int num1 = Integer.parseInt(arr[0]);
-        int num2 = Integer.parseInt(arr[2]);
-        if(arr[1].equals("+")) return num1 + num2;
-        else if(arr[1].equals("-")) return num1 - num2;
-        return 0;
+        for(String s : arr) System.out.println(s);
+        int i = 1;
+        int num = Integer.parseInt(arr[0]);
+        while(i < arr.length) {
+            if(arr[i].equals("+")) {
+                num += Integer.parseInt(arr[i+1]);
+                i += 2;
+            } else if(arr[i].equals("-")) {
+                num -= Integer.parseInt(arr[i+1]);
+                i += 2;
+            } else i++;
+        }
+        return num;
     }
 }
