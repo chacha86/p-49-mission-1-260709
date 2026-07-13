@@ -1,11 +1,18 @@
 public class Token {
     private int num;
     private char operator;
+    private TokenType type;
 
-    public Token(int num, char operator){
+    public Token(int num) {
         this.num = num;
-        this.operator = operator;
+        this.type = TokenType.NUMBER;
     }
+
+    public Token(char operator) {
+        this.operator = operator;
+        this.type = TokenType.OPERATOR;
+    }
+
     public int getNum() {
         return num;
     }
@@ -17,6 +24,9 @@ public class Token {
     }
     public void setOperator(char operator) {
         this.operator = operator;
+    }
+    public TokenType getType() {
+        return type;
     }
 
     @Override
