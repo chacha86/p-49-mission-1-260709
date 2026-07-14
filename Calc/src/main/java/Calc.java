@@ -14,22 +14,34 @@ public class Calc {
     static int calculate(LinkedList<Token> tokens, int[] index) {
         Deque<Integer> stack = new ArrayDeque<>();
         char currentOp = '+';
+        boolean negative = false;        // 부호 전용 변수 (currentOp랑 별개)
+        boolean expectOperator = false;  // 지금 연산자 자리인지, 값 자리인지
 
         while (index[0] < tokens.size()) {
             Token token = tokens.get(index[0]);
 
             if (token.getType() == TokenType.NUMBER) {
-                applyOp(stack, currentOp, token.getNum());
+                int value = negative ? -token.getNum() : token.getNum();
+                applyOp(stack, currentOp, value);
+                negative = false;
+                expectOperator = true;
                 index[0]++;
             } else if (token.getOperator() == '(') {
                 index[0]++;                               // '(' 건너뛰고
                 int innerResult = calculate(tokens, index); // 괄호 안쪽은 재귀로 통째로 계산
+                if (negative) innerResult = -innerResult;
                 applyOp(stack, currentOp, innerResult);
+                negative = false;
+                expectOperator = true;
             } else if (token.getOperator() == ')') {
                 index[0]++;                               // ')' 건너뛰고
                 break;                                     // 이번 재귀 레벨은 여기서 끝
+            } else if (!expectOperator && token.getOperator() == '-') {
+                negative = !negative;    // 값 자리에서 '-' 나옴 = 진짜 연산자 아니라 부호
+                index[0]++;
             } else {
                 currentOp = token.getOperator();
+                expectOperator = false;
                 index[0]++;
             }
         }
