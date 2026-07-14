@@ -1,3 +1,5 @@
+import java.util.ArrayDeque;
+import java.util.Deque;
 import java.util.LinkedList;
 import java.util.StringTokenizer;
 
@@ -5,15 +7,50 @@ public class Calc {
 
     static int run(String a) {
         LinkedList<Token> tokens = toTokenList(a);
-        for(int i = 0; i <tokens.size(); i++){
-            if(tokens.get(i).getType() == TokenType.NUMBER){
+        int[] index = {0};             // 재귀 호출끼리 "어디까지 읽었는지" 공유하는 화이트보드
+        return calculate(tokens, index);
+    }
 
+    static int calculate(LinkedList<Token> tokens, int[] index) {
+        Deque<Integer> stack = new ArrayDeque<>();
+        char currentOp = '+';
+
+        while (index[0] < tokens.size()) {
+            Token token = tokens.get(index[0]);
+
+            if (token.getType() == TokenType.NUMBER) {
+                applyOp(stack, currentOp, token.getNum());
+                index[0]++;
+            } else if (token.getOperator() == '(') {
+                index[0]++;                               // '(' 건너뛰고
+                int innerResult = calculate(tokens, index); // 괄호 안쪽은 재귀로 통째로 계산
+                applyOp(stack, currentOp, innerResult);
+            } else if (token.getOperator() == ')') {
+                index[0]++;                               // ')' 건너뛰고
+                break;                                     // 이번 재귀 레벨은 여기서 끝
+            } else {
+                currentOp = token.getOperator();
+                index[0]++;
             }
         }
-        System.out.println(tokens);
-        return 1;
 
+        int result = 0;
+        for (int n : stack) {
+            result += n;
+        }
+        return result;
     }
+
+    //계산식 중복으로 인한 매서드 작성
+    static void applyOp(Deque<Integer> stack, char op, int value){
+        switch(op) {
+            case '+' -> stack.push(value);
+            case '-' -> stack.push(-value);
+            case '*' -> stack.push(stack.pop() * value);
+            case '/' -> stack.push(stack.pop() / value);
+        }
+    }
+
 
     public static LinkedList<Token> toTokenList(String a){
         //붙어있으면 판단하기 힘드니 '(' 에 해당하는건 양옆에 공백 추가
@@ -26,14 +63,17 @@ public class Calc {
         LinkedList<Token> token = new LinkedList<>();
         while (st.hasMoreTokens()) {
             String piece = st.nextToken();       // 분리된 문자열 따로 저장
-            System.out.println("피스 화긴 : " + piece);
             char charValue = piece.charAt(0);
 
             //문자열이 숫자인지 판단
             if (Character.isDigit(charValue)) {
                 int num = Integer.parseInt(piece);   // 문자열 전체를 숫자로 변환
                 token.add(new Token(num));           // 숫자 토큰 생성
-            } else {
+            }else if(charValue == '-' && piece.length() > 1) {
+                int num = Integer.parseInt(piece);
+                token.add(new Token(num));
+            }
+            else {
                 token.add(new Token(charValue));         // 연산자 토큰 생성
             }
         }
