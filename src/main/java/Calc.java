@@ -24,7 +24,7 @@ public class Calc {
             }
 
             else if(no_space.charAt(i)==')'){
-                for(int k=i-1;k>=0;k--){
+                for(int k=0;k<i;k++){
                     if(no_space.charAt(k)=='('){
                         return run(no_space.substring(k+1,i));
                     }
