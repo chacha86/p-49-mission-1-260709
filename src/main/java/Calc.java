@@ -22,6 +22,14 @@ public class Calc {
                 if(no_space.charAt(i-1)=='*') return mul(run(no_space.substring(0,i-1)),-Integer.parseInt(no_space.substring(i+1,no_space.length())));
                 return sub(run(no_space.substring(0,i)),run(no_space.substring(i+1,no_space.length())));
             }
+
+            else if(no_space.charAt(i)==')'){
+                for(int k=i-1;k>=0;k--){
+                    if(no_space.charAt(k)=='('){
+                        return run(no_space.substring(k+1,i));
+                    }
+                }
+            }
         }
 
         for(int i=0;i<no_space.length();i++){
