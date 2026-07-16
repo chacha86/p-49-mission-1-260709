@@ -19,6 +19,9 @@ public class Calc {
             }
 
             else if(no_space.charAt(i)=='-') {
+                if(no_space.charAt(i-1)=='*'){
+                    return mul(Integer.parseInt(no_space.substring(0,i-1)),-Integer.parseInt(no_space.substring(i+1,no_space.length())));
+                }
                 return sub(run(no_space.substring(0,i)),Integer.parseInt(no_space.substring(i+1,no_space.length())));
             }
 
