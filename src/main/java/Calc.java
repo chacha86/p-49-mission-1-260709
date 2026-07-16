@@ -6,6 +6,10 @@ public class Calc {
     public static int sub(int a, int b){
         return a-b;
     }
+
+    public static int mul(int a, int b){
+        return a*b;
+    }
     public static int run(String s){
         String no_space=s.replace(" ","");
 
@@ -16,6 +20,10 @@ public class Calc {
 
             else if(no_space.charAt(i)=='-') {
                 return sub(run(no_space.substring(0,i)),Integer.parseInt(no_space.substring(i+1,no_space.length())));
+            }
+
+            else if(no_space.charAt(i)=='*'){
+                return mul(Integer.parseInt(no_space.substring(i+1,no_space.length())),run(no_space.substring(0,i)));
             }
         }
 
