@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ce968ac1-23e2-4518-8ab6-8a1a7e149f3b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/back/Calc.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/back/Calc.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeInsightWorkspaceSettings">
+    <option name="optimizeImportsOnTheFly" value="true" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="p-57-260722" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="p-57-260722" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0524543088930894E-59" />
+      <entry key="MS500" value="1.6370588135655E-12" />
+      <entry key="S2" value="0.0018179423424346229" />
+      <entry key="S5" value="0.14832015869312884" />
+      <entry key="S10" value="0.6622564039413931" />
+      <entry key="S30" value="1.810253255568281" />
+      <entry key="S60" value="2.329951320771583" />
+      <entry key="M2" value="2.651321229602386" />
+      <entry key="M5" value="3.9573430416656588" />
+      <entry key="M10" value="10.873743052222446" />
+      <entry key="M15" value="19.848058089793287" />
+      <entry key="M30" value="46.50425804135024" />
+      <entry key="H1" value="98.6058359245515" />
+      <entry key="H2" value="192.18633968710688" />
+      <entry key="H4" value="311.74082864808173" />
+      <entry key="D1" value="518.208707545593" />
+      <entry key="W1" value="571.4311642759924" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.000005508152754" />
+      <entry key="MS500" value="1.088760261642612" />
+      <entry key="S2" value="1.5984437832555016" />
+      <entry key="S5" value="2.2234923276308702" />
+      <entry key="S10" value="2.8116763001478464" />
+      <entry key="S30" value="3.5034363318725914" />
+      <entry key="S60" value="3.7361459244401662" />
+      <entry key="M2" value="3.8722916110087846" />
+      <entry key="M5" value="4.693212443469122" />
+      <entry key="M10" value="8.432547649867722" />
+      <entry key="M15" value="12.759073373072612" />
+      <entry key="M30" value="23.517083478475815" />
+      <entry key="H1" value="38.668326989466664" />
+      <entry key="H2" value="58.147778568693205" />
+      <entry key="H4" value="78.41443763581955" />
+      <entry key="D1" value="109.18804447243836" />
+      <entry key="W1" value="116.66882529904537" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.599290083598614E-4" />
+      <entry key="MS500" value="0.20773190734282457" />
+      <entry key="S2" value="0.9233275092428018" />
+      <entry key="S5" value="1.8398463635110613" />
+      <entry key="S10" value="3.076576144935361" />
+      <entry key="S30" value="5.126755448618327" />
+      <entry key="S60" value="5.96312442876868" />
+      <entry key="M2" value="6.4693962343908815" />
+      <entry key="M5" value="8.624586527147205" />
+      <entry key="M10" value="19.283445637388553" />
+      <entry key="M15" value="32.58397802379808" />
+      <entry key="M30" value="69.99848524955301" />
+      <entry key="H1" value="137.2524436444178" />
+      <entry key="H2" value="250.31498144899908" />
+      <entry key="H4" value="390.1407616558083" />
+      <entry key="D1" value="627.3929646561185" />
+      <entry key="W1" value="688.0993987730233" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Gq8q9UEHBp9Z5poBhXUypb7z9A" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.Build p-57-260722.executor": "Run",
+    "JUnit.AppTest.executor": "Run",
+    "JUnit.AppTest.t1.executor": "Run",
+    "JUnit.CalcTest,t1 and 27 more.executor": "Run",
+    "JUnit.CalcTest.executor": "Run",
+    "JUnit.CalcTest.t10.executor": "Run",
+    "JUnit.CalculatorTest.executor": "Run",
+    "JUnit.CalculatorTest.t1.executor": "Run",
+    "JUnit.CalculatorTest.t2.executor": "Run",
+    "JUnit.CalculatorTest.t4.executor": "Run",
+    "JUnit.CalculatorTest.test1.executor": "Run",
+    "JUnit.RqTest.executor": "Run",
+    "JUnit.RqTest.t4.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/ster1/IdeaProjects/p-57-260722/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.CalcTest">
+    <configuration name="CalcTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="CalcTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalcTest,t1 and 27 more" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="TEST_OBJECT" value="pattern" />
+      <patterns>
+        <pattern testClass="CalcTest,t1" />
+        <pattern testClass="CalcTest,t2" />
+        <pattern testClass="CalcTest,t3" />
+        <pattern testClass="CalcTest,t4" />
+        <pattern testClass="CalcTest,t5" />
+        <pattern testClass="CalcTest,t6" />
+        <pattern testClass="CalcTest,t7" />
+        <pattern testClass="CalcTest,t8" />
+        <pattern testClass="CalcTest,t9" />
+        <pattern testClass="CalcTest,t10" />
+        <pattern testClass="CalcTest,t11" />
+        <pattern testClass="CalcTest,t12" />
+        <pattern testClass="CalcTest,t13" />
+        <pattern testClass="CalcTest,t14" />
+        <pattern testClass="CalcTest,t15" />
+        <pattern testClass="CalcTest,t16" />
+        <pattern testClass="CalcTest,t17" />
+        <pattern testClass="CalcTest,t18" />
+        <pattern testClass="CalcTest,t19" />
+        <pattern testClass="CalcTest,t20" />
+        <pattern testClass="CalcTest,t21" />
+        <pattern testClass="CalcTest,t22" />
+        <pattern testClass="CalcTest,t23" />
+        <pattern testClass="CalcTest,t24" />
+        <pattern testClass="CalcTest,t25" />
+        <pattern testClass="CalcTest,t26" />
+        <pattern testClass="CalcTest,t27" />
+        <pattern testClass="CalcTest,t28" />
+      </patterns>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalcTest.t10" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="CalcTest" />
+      <option name="METHOD_NAME" value="t10" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalcTest.t2" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="CalcTest" />
+      <option name="METHOD_NAME" value="t2" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalcTest.t4" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="CalcTest" />
+      <option name="METHOD_NAME" value="t4" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.CalcTest" />
+        <item itemvalue="JUnit.CalcTest.t10" />
+        <item itemvalue="JUnit.CalcTest,t1 and 27 more" />
+        <item itemvalue="JUnit.CalcTest.t2" />
+        <item itemvalue="JUnit.CalcTest.t4" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.26222.65" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.26222.65" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ce968ac1-23e2-4518-8ab6-8a1a7e149f3b" name="Changes" comment="" />
+      <created>1784687930285</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1784687930285</updated>
+      <workItem from="1784687931437" duration="18931000" />
+      <workItem from="1784711864613" duration="895000" />
+      <workItem from="1784712795488" duration="8310000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
