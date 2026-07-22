@@ -1,6 +1,3 @@
-import java.io.IOException;
-import java.util.Arrays;
-
 public class Calc {
     private String expr; // 계산할 수식 문자열
     private int pos = -1; // 현재 읽고 있는 문자의 위치
