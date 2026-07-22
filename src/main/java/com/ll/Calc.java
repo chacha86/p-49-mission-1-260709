@@ -70,6 +70,20 @@ public class Calc {
         return -1;
     }
 
+    public static boolean isUnaryParenthesizedExpression(String expression){
+        if (expression.length() < 3){
+            return false;
+        }
+
+        char first = expression.charAt(0);
+
+        if(first != '+' && first != '-'){
+            return false;
+        }
+
+        return isWrappedByParentheses(expression.substring(1));
+    }
+
     public static boolean isWrappedByParentheses(String expression){
         if (expression.length() < 2) {
             return false;
@@ -115,6 +129,17 @@ public class Calc {
 
         // 더 이상 연산자가 없으면 term이다.
         if(operatorIndex == -1){
+            if(isUnaryParenthesizedExpression(expression)){ // 단항 연산자가 붙은 형태인가?
+                char sign = expression.charAt(0);
+                String innerExpression = expression.substring(1);
+
+                int value = run(innerExpression);
+                if (sign == '-'){
+                    return -value;
+                }
+                return value;
+            }
+
             return Integer.parseInt(expression.trim());
         }
 
