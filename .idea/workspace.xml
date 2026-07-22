@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ce968ac1-23e2-4518-8ab6-8a1a7e149f3b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/back/Calc.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/back/Calc.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeInsightWorkspaceSettings">
+    <option name="optimizeImportsOnTheFly" value="true" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="6.078825625127428E-21" />
+      <entry key="MS500" value="1.5720524055199463E-4" />
+      <entry key="S2" value="0.1882939546546528" />
+      <entry key="S5" value="0.7779925562645029" />
+      <entry key="S10" value="1.3089564844210642" />
+      <entry key="S30" value="2.997110375880398" />
+      <entry key="S60" value="4.932371742096775" />
+      <entry key="M2" value="8.617422627492894" />
+      <entry key="M5" value="18.75887325585304" />
+      <entry key="M10" value="28.62006618137976" />
+      <entry key="M15" value="35.559930185911035" />
+      <entry key="M30" value="57.0270023889017" />
+      <entry key="H1" value="107.0888588637478" />
+      <entry key="H2" value="188.8341807290151" />
+      <entry key="H4" value="277.2109870168099" />
+      <entry key="D1" value="407.08559909239244" />
+      <entry key="W1" value="437.6104812259497" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0000005040256092" />
+      <entry key="MS500" value="1.0576658061747433" />
+      <entry key="S2" value="1.711188884575571" />
+      <entry key="S5" value="2.3010509960630428" />
+      <entry key="S10" value="2.6317510187069857" />
+      <entry key="S30" value="3.310422416978884" />
+      <entry key="S60" value="4.012596770887798" />
+      <entry key="M2" value="5.2727892763449775" />
+      <entry key="M5" value="8.321515277035326" />
+      <entry key="M10" value="11.339781302417213" />
+      <entry key="M15" value="13.476078331774685" />
+      <entry key="M30" value="18.384229793759193" />
+      <entry key="H1" value="26.172078059709868" />
+      <entry key="H2" value="37.052839542183264" />
+      <entry key="H4" value="48.12461514842217" />
+      <entry key="D1" value="63.76581249072364" />
+      <entry key="W1" value="67.3666816501162" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0012275521267016577" />
+      <entry key="MS500" value="0.26726268498856465" />
+      <entry key="S2" value="1.2973767258181739" />
+      <entry key="S5" value="2.67362115047918" />
+      <entry key="S10" value="3.6874621809295145" />
+      <entry key="S30" value="6.189061877094754" />
+      <entry key="S60" value="8.867498653142768" />
+      <entry key="M2" value="13.832664241480272" />
+      <entry key="M5" value="27.034810767782485" />
+      <entry key="M10" value="39.923608538004395" />
+      <entry key="M15" value="49.004679398626855" />
+      <entry key="M30" value="75.38644143172304" />
+      <entry key="H1" value="133.24036728279037" />
+      <entry key="H2" value="225.87057428442327" />
+      <entry key="H4" value="325.32408644335686" />
+      <entry key="D1" value="470.84868499227986" />
+      <entry key="W1" value="504.9767462066006" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Gq8q9UEHBp9Z5poBhXUypb7z9A" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.AppTest.executor": "Run",
+    "JUnit.AppTest.t1.executor": "Run",
+    "JUnit.CalcTest,t1 and 27 more.executor": "Run",
+    "JUnit.CalcTest.executor": "Run",
+    "JUnit.CalculatorTest.executor": "Run",
+    "JUnit.CalculatorTest.t1.executor": "Run",
+    "JUnit.CalculatorTest.t2.executor": "Run",
+    "JUnit.CalculatorTest.t4.executor": "Run",
+    "JUnit.CalculatorTest.test1.executor": "Run",
+    "JUnit.RqTest.executor": "Run",
+    "JUnit.RqTest.t4.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/ster1/IdeaProjects/p-57-260722/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.CalcTest">
+    <configuration name="CalcTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="CalcTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalcTest,t1 and 27 more" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="TEST_OBJECT" value="pattern" />
+      <patterns>
+        <pattern testClass="CalcTest,t1" />
+        <pattern testClass="CalcTest,t2" />
+        <pattern testClass="CalcTest,t3" />
+        <pattern testClass="CalcTest,t4" />
+        <pattern testClass="CalcTest,t5" />
+        <pattern testClass="CalcTest,t6" />
+        <pattern testClass="CalcTest,t7" />
+        <pattern testClass="CalcTest,t8" />
+        <pattern testClass="CalcTest,t9" />
+        <pattern testClass="CalcTest,t10" />
+        <pattern testClass="CalcTest,t11" />
+        <pattern testClass="CalcTest,t12" />
+        <pattern testClass="CalcTest,t13" />
+        <pattern testClass="CalcTest,t14" />
+        <pattern testClass="CalcTest,t15" />
+        <pattern testClass="CalcTest,t16" />
+        <pattern testClass="CalcTest,t17" />
+        <pattern testClass="CalcTest,t18" />
+        <pattern testClass="CalcTest,t19" />
+        <pattern testClass="CalcTest,t20" />
+        <pattern testClass="CalcTest,t21" />
+        <pattern testClass="CalcTest,t22" />
+        <pattern testClass="CalcTest,t23" />
+        <pattern testClass="CalcTest,t24" />
+        <pattern testClass="CalcTest,t25" />
+        <pattern testClass="CalcTest,t26" />
+        <pattern testClass="CalcTest,t27" />
+        <pattern testClass="CalcTest,t28" />
+      </patterns>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalcTest.t1" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="CalcTest" />
+      <option name="METHOD_NAME" value="t1" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalcTest.t2" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="CalcTest" />
+      <option name="METHOD_NAME" value="t2" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalcTest.t4" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="p-57-260722.test" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="CalcTest" />
+      <option name="METHOD_NAME" value="t4" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.CalcTest" />
+        <item itemvalue="JUnit.CalcTest,t1 and 27 more" />
+        <item itemvalue="JUnit.CalcTest.t2" />
+        <item itemvalue="JUnit.CalcTest.t4" />
+        <item itemvalue="JUnit.CalcTest.t1" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.26222.65" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.26222.65" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ce968ac1-23e2-4518-8ab6-8a1a7e149f3b" name="Changes" comment="" />
+      <created>1784687930285</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1784687930285</updated>
+      <workItem from="1784687931437" duration="17910000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
