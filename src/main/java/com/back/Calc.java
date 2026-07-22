@@ -59,7 +59,9 @@ public class Calc {
             } else {
                 String leftText = text.substring(0, minusIndex).trim();
                 String rightText = text.substring(minusIndex + 1).trim();
-                return run(leftText) - run(rightText);
+
+                int leftValue = leftText.isEmpty() ? 0 : run(leftText);
+                return leftValue - run(rightText);
             }
         }
 
