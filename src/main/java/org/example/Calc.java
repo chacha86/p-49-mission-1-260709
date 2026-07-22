@@ -1,77 +1,80 @@
 package org.example;
 
 public class Calc {
+    public static int run(String expression) {
+        expression = expression.trim();
 
-    public static int run(String expr) {
+        expression = StripOuterPatentheses(expression);
 
-        expr = stripOuterParentheses(expr);
-
-        if (expr.startsWith("-") && isWrappedWithParentheses(expr.substring(1))) {
-            return -run(expr.substring(1));
+        int pos = findOperatorIndex(expression, " + ");
+        if (pos != -1) {
+            String left = expression.substring(0, pos);
+            String right = expression.substring(pos + 3);
+            return run(left) + run(right);
         }
 
-        int level = 0;
-        for (int i = expr.length() - 1; i >= 0; i--) {
-            char c = expr.charAt(i);
-            if (c == ')') level++;
-            else if (c == '(') level--;
-            else if (level == 0 && (c == '+' || c == '-')) {
-                if (c == '-') {
-                    int prevIdx = i - 1;
-                    while (prevIdx >= 0 && Character.isWhitespace(expr.charAt(prevIdx))) {
-                        prevIdx--;
-                    }
-                    if (prevIdx < 0 || isOperator(expr.charAt(prevIdx))) {
-                        continue;
-                    }
+        pos = findOperatorIndex(expression, " - ");
+        if (pos != -1) {
+            String left = expression.substring(0, pos);
+            String right = expression.substring(pos + 3);
+            return run(left) - run(right);
+        }
+
+        pos = findOperatorIndex(expression, " * ");
+        if (pos != -1) {
+            String left = expression.substring(0, pos);
+            String right = expression.substring(pos + 3);
+            return run(left) * run(right);
+        }
+
+        if (expression.startsWith("-")) {
+            return -1 * run(expression.substring(1));
+        }
+
+        return Integer.parseInt(expression);
+    }
+
+    public static String StripOuterPatentheses(String expression) {
+        while (expression.startsWith("(") && expression.endsWith(")")) {
+            int level = 0;
+            boolean isPair = true;
+
+            for (int i = 0; i < expression.length(); i++) {
+                char c = expression.charAt(i);
+                if (c == '(') level++;
+                else if (c == ')') level--;
+
+                if (level == 0 && i < expression.length() - 1) {
+                    isPair = false;
+                    break;
                 }
-
-                String left = expr.substring(0, i);
-                String right = expr.substring(i + 1);
-
-                if (c == '+') return run(left) + run(right);
-                else return run(left) - run(right);
             }
+
+            if (isPair) {
+                expression = expression.substring(1, expression.length() - 1).trim();
+            }
+
+            else
+                break;
         }
 
-        level = 0;
-        for (int i = expr.length() - 1; i >= 0; i--) {
-            char c = expr.charAt(i);
+        return expression;
+    }
+
+    private static int findOperatorIndex(String expression, String target) {
+        int level = 0;
+
+        for (int i = expression.length() - 1; i >= 0; i--) {
+            char c = expression.charAt(i);
+
             if (c == ')') level++;
             else if (c == '(') level--;
-            else if (level == 0 && c == '*') {
-                String left = expr.substring(0, i);
-                String right = expr.substring(i + 1);
-                return run(left) * run(right);
+
+            if (level == 0 && expression.startsWith(target, i)) {
+                return i;
             }
         }
 
-        return Integer.parseInt(expr);
-    }
-
-    private static String stripOuterParentheses(String expr) {
-        expr = expr.trim();
-        while (isWrappedWithParentheses(expr)) {
-            expr = expr.substring(1, expr.length() - 1).trim();
-        }
-        return expr;
-    }
-
-    private static boolean isWrappedWithParentheses(String expr) {
-        if (!expr.startsWith("(") || !expr.endsWith(")")) return false;
-
-        int level = 0;
-        for (int i = 0; i < expr.length(); i++) {
-            char c = expr.charAt(i);
-            if (c == '(') level++;
-            else if (c == ')') level--;
-
-            if (level == 0 && i < expr.length() - 1) return false;
-        }
-        return level == 0;
-    }
-
-    private static boolean isOperator(char c) {
-        return c == '+' || c == '-' || c == '*';
+        return -1;
     }
 }
